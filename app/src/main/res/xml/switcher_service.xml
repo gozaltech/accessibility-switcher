@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:accessibilityEventTypes="typeTouchInteractionStart"
+    android:accessibilityFeedbackType="feedbackAudible|feedbackHaptic"
+    android:accessibilityFlags="flagEnableAccessibilityVolume|flagRequestFilterKeyEvents|flagRequestTouchExplorationMode|flagServiceHandlesDoubleTap|flagRequestMultiFingerGestures"
+    android:canRequestFilterKeyEvents="true"
+    android:canRequestTouchExplorationMode="true"
+    android:canRetrieveWindowContent="false"
+    android:description="@string/service_description"
+    android:isAccessibilityTool="true"
+    tools:targetApi="31"
+    android:notificationTimeout="0"
+    android:summary="@string/service_summary" />

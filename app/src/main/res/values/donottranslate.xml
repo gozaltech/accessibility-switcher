@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Accessibility Switcher</string>
+    <string name="service_label">Accessibility Switcher</string>
+    <string name="speech_voice_label">%1$s, %2$s</string>
+    <string name="method_shizuku">Shizuku</string>
+</resources>

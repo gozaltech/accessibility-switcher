@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutId="open_switcher"
+        android:shortcutLongLabel="@string/shortcut_open_long"
+        android:shortcutShortLabel="@string/shortcut_open_short">
+        <intent
+            android:action="org.gozaltech.a11yswitcher.action.OPEN_SWITCHER"
+            android:targetClass="org.gozaltech.a11yswitcher.command.ShortcutActivity"
+            android:targetPackage="org.gozaltech.a11yswitcher" />
+    </shortcut>
+</shortcuts>

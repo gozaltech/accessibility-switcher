@@ -1,0 +1,34 @@
+naming:
+  FunctionNaming:
+    ignoreAnnotated: ['Composable']
+
+complexity:
+  LongMethod:
+    ignoreAnnotated: ['Composable']
+  TooManyFunctions:
+    ignoreOverridden: true
+  LongParameterList:
+    ignoreAnnotated: ['Composable']
+
+style:
+  MagicNumber:
+    ignorePropertyDeclaration: true
+    ignoreCompanionObjectPropertyDeclaration: true
+    ignoreEnums: true
+    ignoreAnnotated: ['Composable']
+  ForbiddenImport:
+    active: true
+    forbiddenImports:
+      - value: 'android.os.Handler'
+        reason: 'Use coroutines, for example MainTimer.'
+      - value: 'java.util.concurrent.TimeUnit'
+        reason: 'Use kotlin.time.Duration.'
+      - value: 'java.util.UUID'
+        reason: 'Use kotlin.uuid.Uuid.'
+  ForbiddenMethodCall:
+    active: true
+    methods:
+      - value: 'kotlin.runCatching'
+        reason: 'It also catches CancellationException. Catch specific exceptions and return a result type.'
+      - value: 'java.lang.System.currentTimeMillis'
+        reason: 'Use kotlin.time.Clock.'
